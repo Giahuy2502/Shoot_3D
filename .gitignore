@@ -1,0 +1,7 @@
+﻿Library
+Logs
+obj
+.idea
+*.sln
+Assembly-CSharp.csproj
+UserSettings
