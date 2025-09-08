@@ -5,3 +5,4 @@ obj
 *.sln
 Assembly-CSharp.csproj
 UserSettings
+*.csproj
